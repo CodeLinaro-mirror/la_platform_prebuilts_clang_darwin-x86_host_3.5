@@ -15,7 +15,7 @@ done
 
 # Copy libraries
 echo Copying libc++.dylib
-cp -a ${ANDROID_HOST_OUT}/lib64/libc++.dylib lib/
+cp -a ${ANDROID_HOST_OUT}/lib/libc++.dylib lib/
 
 # Copy header files
 rm -rf lib/clang/*/include/*
